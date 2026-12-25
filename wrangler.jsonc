@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "studyhub",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  }
+  // Uncomment after running: npx wrangler d1 create studyhub-db
+  // "d1_databases": [
+  //   {
+  //     "binding": "DB",
+  //     "database_name": "studyhub-db",
+  //     "database_id": "PASTE_YOUR_DATABASE_ID_HERE"
+  //   }
+  // ]
+}
